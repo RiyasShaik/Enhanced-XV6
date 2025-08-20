@@ -1,0 +1,12 @@
+*.o
+*.d
+*.asm
+*.sym
+*.img
+kernel/kernel
+user/_*
+mkfs/mkfs
+.gdbinit
+.vscode/
+fs.img
+xv6.out*
